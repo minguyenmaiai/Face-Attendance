@@ -20,8 +20,28 @@ It automatically detects and recognizes faces in real time, then records check-i
 
 ---
 
-## 🔹 Key Features
+## Key Features
 - Real-time **face detection and recognition** via camera.  
 - Easy **enrollment and removal** of faces.  
 - Automated **attendance management**: check-in, check-out, late arrivals, early leaves.  
-- Integrated with **Database + Dashboard** for reporting and analytics.  
+- Integrated with **Database + Dashboard** for reporting and analytics.
+
+---
+  ## Attendance Workflow
+
+- User clicks **Take Attendance** → Camera turns on.  
+- The system recognizes faces in real time:  
+  - If recognized → Shows the user’s name, logs data to **Google Sheets** and **SQL Server**.  
+  - If not recognized → Displays **"Unknown"**.  
+- The attendance table updates automatically with **ID, Name, Date, Time In, Time Out**.  
+
+### Example Screens
+
+- **Main Interface:**  
+![Attendance UI](https://github.com/minguyenmaiai/Face-Attendance/blob/8ffa367d5503719338030e89f3d41ce7a7259c75/Picture10.png)
+
+- **Face Recognition:**  
+![Camera Face Recognition](https://github.com/minguyenmaiai/Face-Attendance/blob/8ffa367d5503719338030e89f3d41ce7a7259c75/Picture11.png)
+
+- **Updated Attendance Table:**  
+![Attendance Table](https://github.com/minguyenmaiai/Face-Attendance/blob/8ffa367d5503719338030e89f3d41ce7a7259c75/Picture12.png)
